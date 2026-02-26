@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AnimeCharacter/AnimeCharacter.Tests.csproj" Id="c9e4288c-d03a-4802-b409-f350dfa147e0" />
+  <Project Path="AnimeCharacters/AnimeCharacters.Api.csproj" />
+</Solution>
